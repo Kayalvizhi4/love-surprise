@@ -1,0 +1,297 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>For My Love ❤️</title>
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Segoe UI", sans-serif;
+        overflow: hidden;
+      }
+
+      .page {
+        display: none;
+        min-height: 100vh;
+        padding: 40px;
+        color: white;
+        text-align: center;
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+      }
+
+      .active {
+        display: block;
+      }
+
+      #page1 {
+        background-image: url("bg1.jpg");
+      }
+
+      #page2 {
+        background-image: url("bg2.jpg");
+      }
+
+      #page3 {
+        background-image: url("bg3.jpg");
+      }
+
+      #page4 {
+        background-image: url("bg4.jpg");
+      }
+
+      .overlay {
+        background: rgba(0, 0, 0, 0.45);
+        min-height: 100vh;
+        padding: 40px;
+      }
+
+      h1 {
+        margin-top: 40px;
+        font-size: 40px;
+        text-shadow: 2px 2px 10px black;
+      }
+
+      p {
+        font-size: 24px;
+        line-height: 1.8;
+        margin-top: 30px;
+      }
+
+      button {
+        padding: 12px 25px;
+        font-size: 18px;
+        border: none;
+        border-radius: 30px;
+        cursor: pointer;
+        margin: 15px;
+      }
+
+      img {
+        width: 220px;
+        height: 280px;
+        object-fit: cover;
+        border-radius: 20px;
+        margin: 10px;
+        box-shadow: 0 0 15px rgba(255, 255, 255, 0.5);
+      }
+
+      .sparkles {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        pointer-events: none;
+        z-index: 999;
+      }
+
+      .sparkles::before {
+        content: "✨😘🤗💙🖤✨💋💙🖤✨💋💙🖤✨";
+        position: absolute;
+        width: 100%;
+        font-size: 24px;
+        animation: fall 12s linear infinite;
+      }
+
+      @keyframes fall {
+        0% {
+          transform: translateY(-100%);
+          opacity: 1;
+        }
+        100% {
+          transform: translateY(110vh);
+          opacity: 0;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="sparkles"></div>
+
+    <!-- PAGE 1 -->
+
+    <div id="page1" class="page active">
+      <div class="overlay">
+        <h1>💌 Hi My Man 💌</h1>
+
+        <p>
+          This is not just a website...
+          <br /><br />
+          It's a small piece of my heart.
+          <br /><br />
+          Before you continue... I just want you to know that this little
+          surprise was made with a lot of luv....ummahhhh💋💙🖤
+        </p>
+
+        <button onclick="nextPage('page2')">Open My Heart ❤️</button>
+      </div>
+    </div>
+
+    <!-- PAGE 2 -->
+
+    <div id="page2" class="page">
+      <div class="overlay">
+        <h1>📸 Our Memories 📸</h1>
+
+        <br />
+
+        <img src="photo1.jpg" />
+        <img src="photo2.jpg" />
+        <img src="photo3.jpg" />
+
+        <p>
+          Some photos capture moments. These photos capture pieces of our
+          happiness. And every one of them has you in it. ❤️
+        </p>
+
+        <button onclick="nextPage('page3')">Continue ❤️</button>
+      </div>
+    </div>
+
+    <!-- PAGE 3 -->
+
+    <div id="page3" class="page">
+      <div class="overlay">
+        <h1>🥹 Something I Want To Say</h1>
+
+        <p>
+          Life introduced me to many people. But you became the person I never
+          want to lose. Not because you're perfect... But because my heart feels
+          safe with you. En life la nadandha best vishayam nee dhan... adhanala
+          dhan unna pathi yosikadha naale illa❤️ Sila neram naan unna evlo love
+          panren nu words la solla mudiyadhu pa but yeww are my
+          everything🥹💙🖤😘Life enna maarnalum unnoda place en manasula eppovum
+          special ah dhan irukum promise❤️ I ALWAYS BE WID YOU PAHH😘💙🖤
+        </p>
+
+        <button onclick="nextPage('page4')">One Last Question ❤️</button>
+      </div>
+    </div>
+
+    <!-- PAGE 4 -->
+
+    <div id="page4" class="page">
+      <div class="overlay">
+        <h1>🌹 My Question 🌹</h1>
+
+        <p>
+          Thank you for walking into my life. Thank you for becoming my comfort,
+          my happiness, and my favourite person. No matter what happens
+          tomorrow... My heart will always be grateful for you❤️ If life gives
+          me a thousand choices... I would still choose you. Again. And Again.
+          And Again💙🖤
+        </p>
+
+        <h2 style="margin-top: 30px">Can I Love You Forever?</h2>
+
+        <button onclick="yesLove()">YES 💙</button>
+
+        <button id="noBtn" onmouseover="runAway()">NO 😜</button>
+        <p>Future Husband Status: Loading... ██████████ 100% Completed💙🖤</p>
+      </div>
+    </div>
+
+    <script>
+      function nextPage(page) {
+        document.querySelectorAll(".page").forEach(function (item) {
+          item.classList.remove("active");
+        });
+
+        document.getElementById(page).classList.add("active");
+      }
+
+      function yesLove() {
+        document.body.innerHTML = `
+
+<div style="
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:url('bg4.jpg');
+background-size:cover;
+color:black;
+padding:30px;
+">
+
+<h1 style="font-size:50px;">
+❤️ FOREVER STARTS WITH YOU ❤️
+</h1>
+
+<p style="
+font-size:28px;
+max-width:800px;
+line-height:1.8;
+margin-top:20px;
+">
+
+Thank you for every smile.
+
+Thank you for every hug.
+
+Thank you for every memory.
+
+You are not just someone I love...
+
+You are my favourite person.
+
+Today...
+
+Tomorrow...
+
+And Always.
+
+One last thing...
+
+Close your eyes for a second.
+
+Imagine I'm there beside you.
+
+A warm hug 🤗
+
+A gentle forehead kiss 😘
+
+And a promise...
+
+No matter what happens,
+
+I'll keep choosing you.
+
+💙🖤
+
+
+
+</p>
+
+<h2 style="margin-top:30px;">
+🤗 Unlimited Hugs Sent 🤗
+</h2>
+
+</div>
+
+`;
+      }
+
+      function runAway() {
+        let btn = document.getElementById("noBtn");
+
+        btn.style.position = "absolute";
+
+        btn.style.left = Math.random() * 80 + "%";
+
+        btn.style.top = Math.random() * 80 + "%";
+      }
+    </script>
+  </body>
+</html>
